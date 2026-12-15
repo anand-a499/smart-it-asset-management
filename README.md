@@ -3,7 +3,7 @@
 A full stack app for tracking company IT assets, employees, and software subscriptions, with a dashboard for expenses, renewals, and license utilization.
 
 Built for the PayAssured Full Stack Internship Assignment.
-Author: YOUR NAME (CHANGE)
+Author:Anand H
 
 ## Tech stack
 
